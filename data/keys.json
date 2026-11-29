@@ -1,0 +1,22 @@
+{
+  "north": {
+    "crv": "Ed25519",
+    "x": "B9sJHEbuezPLkm13B29QiGPi1HShibQbFZmwJM6uRsA",
+    "kty": "OKP"
+  },
+  "west": {
+    "crv": "Ed25519",
+    "x": "7pJQmKMMnJp_ZmY4PjMz4hgnA4cUwxEKiB2_U0h6K50",
+    "kty": "OKP"
+  },
+  "directory": {
+    "crv": "Ed25519",
+    "x": "uEXhYXTcHCLufudTvC2_qsgcwWZCSRvhXtea3vZ-c7I",
+    "kty": "OKP"
+  },
+  "equipment": {
+    "crv": "Ed25519",
+    "x": "VQS2WsLDxpHquYbRM-ipFELJHh8nR4R38GjgEV0ih8o",
+    "kty": "OKP"
+  }
+}

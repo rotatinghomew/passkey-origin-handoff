@@ -1,0 +1,183 @@
+{
+  "facts": {
+    "sites": [
+      [
+        "north",
+        "north.localhost",
+        4101
+      ],
+      [
+        "west",
+        "west.localhost",
+        4102
+      ],
+      [
+        "union",
+        "union.localhost",
+        4103
+      ]
+    ],
+    "aliases": [
+      [
+        "north",
+        "N-17",
+        "p-12"
+      ],
+      [
+        "west",
+        "N-17",
+        "p-99"
+      ],
+      [
+        "west",
+        "W-03",
+        "p-12"
+      ]
+    ],
+    "items": [
+      [
+        "case-17",
+        "north",
+        "N-17",
+        "radio-4"
+      ],
+      [
+        "case-43",
+        "west",
+        "W-03",
+        "tripod-9"
+      ],
+      [
+        "case-18",
+        "west",
+        "N-17",
+        "battery-2"
+      ]
+    ],
+    "retirement": [
+      [
+        "north",
+        80
+      ],
+      [
+        "west",
+        95
+      ]
+    ],
+    "operation_receipts": [
+      [
+        "return-17",
+        "case-17",
+        "p-12",
+        "north",
+        67
+      ],
+      [
+        "return-43",
+        "case-43",
+        "p-12",
+        "union",
+        76
+      ]
+    ]
+  },
+  "observations": [
+    {
+      "arrived_at": 31,
+      "issuer": "north",
+      "kind": "badge-record",
+      "id": "b-17",
+      "claims": {
+        "local_id": "N-17",
+        "state": "assigned",
+        "person": "p-12"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6Im5vcnRoIn0.eyJpc3MiOiJub3J0aCIsInJlZiI6ImItMTciLCJraW5kIjoiYmFkZ2UtcmVjb3JkIiwibG9jYWxfaWQiOiJOLTE3Iiwic3RhdGUiOiJhc3NpZ25lZCIsInBlcnNvbiI6InAtMTIifQ.OHZqPh_Hv6Q-YUG-2OaUhcWIsjpd0y1RyjRPHuddQDNo9euC9zVaT9dYxaKkVCbYlzx8zExmpy33ZoUb3VliBw"
+    },
+    {
+      "arrived_at": 34,
+      "issuer": "west",
+      "kind": "badge-record",
+      "id": "b-19",
+      "claims": {
+        "local_id": "N-17",
+        "state": "assigned",
+        "person": "p-99"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6Indlc3QifQ.eyJpc3MiOiJ3ZXN0IiwicmVmIjoiYi0xOSIsImtpbmQiOiJiYWRnZS1yZWNvcmQiLCJsb2NhbF9pZCI6Ik4tMTciLCJzdGF0ZSI6ImFzc2lnbmVkIiwicGVyc29uIjoicC05OSJ9.beBfK2JiG6rNNlo0MSyUkmiA59lDkONGjjtOhuC33Q_Uv6iTQef2-2D6Fq56ekv5Y31Cfpg6zmavrMsEy5eKAg"
+    },
+    {
+      "arrived_at": 44,
+      "issuer": "directory",
+      "kind": "alias-review",
+      "id": "d-6",
+      "claims": {
+        "local_id": "W-03",
+        "site": "west",
+        "person": "p-12",
+        "revision": 2
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImRpcmVjdG9yeSJ9.eyJpc3MiOiJkaXJlY3RvcnkiLCJyZWYiOiJkLTYiLCJraW5kIjoiYWxpYXMtcmV2aWV3IiwibG9jYWxfaWQiOiJXLTAzIiwic2l0ZSI6Indlc3QiLCJwZXJzb24iOiJwLTEyIiwicmV2aXNpb24iOjJ9.QISdGKV_hyWfrj7EJlj-9tQXeh8g-PUEvLKvxN7qakEJ1bR8CU3xAtNnf84w8hu_Z1oUjshJhjkHIcG6RptzCg"
+    },
+    {
+      "arrived_at": 55,
+      "issuer": "equipment",
+      "kind": "handoff-window",
+      "id": "h-17",
+      "claims": {
+        "item": "case-17",
+        "from": "north",
+        "to": "union"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImVxdWlwbWVudCJ9.eyJpc3MiOiJlcXVpcG1lbnQiLCJyZWYiOiJoLTE3Iiwia2luZCI6ImhhbmRvZmYtd2luZG93IiwiaXRlbSI6ImNhc2UtMTciLCJmcm9tIjoibm9ydGgiLCJ0byI6InVuaW9uIn0.bieuMsKr05QmtpVoofZBk6TcsiBoRwq4TN1TxHLijbNYI8ULsCiD0oCYUyCnnBSorE6sH9VW3FWPNHyyfNByAw"
+    },
+    {
+      "arrived_at": 69,
+      "issuer": "north",
+      "kind": "badge-record",
+      "id": "b-18",
+      "claims": {
+        "local_id": "N-17",
+        "state": "disputed",
+        "person": "p-12"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6Im5vcnRoIn0.eyJpc3MiOiJub3J0aCIsInJlZiI6ImItMTgiLCJraW5kIjoiYmFkZ2UtcmVjb3JkIiwibG9jYWxfaWQiOiJOLTE3Iiwic3RhdGUiOiJkaXNwdXRlZCIsInBlcnNvbiI6InAtMTIifQ.mDrdZyGnwkU5ABTtCeH_BrY_-t-9xiRWzwXdb8AqZmHJruB6GIv8q6032PJAwJByIKKP3Y_4x1XlsqYDm_0lAA"
+    },
+    {
+      "arrived_at": 74,
+      "issuer": "equipment",
+      "kind": "return-receipt",
+      "id": "r-17",
+      "claims": {
+        "operation": "return-17",
+        "item": "case-17",
+        "received_at": 67
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImVxdWlwbWVudCJ9.eyJpc3MiOiJlcXVpcG1lbnQiLCJyZWYiOiJyLTE3Iiwia2luZCI6InJldHVybi1yZWNlaXB0Iiwib3BlcmF0aW9uIjoicmV0dXJuLTE3IiwiaXRlbSI6ImNhc2UtMTciLCJyZWNlaXZlZF9hdCI6Njd9.7rtJWRuFgGMW3oqG62Ie-LhPMOtEObzCqN_rATFgACcNTtdsX_4_Jq2IEfCtNiuUlchGvo5dtASk55QTuOtUBA"
+    },
+    {
+      "arrived_at": 75,
+      "issuer": "equipment",
+      "kind": "handoff-window",
+      "id": "h-43",
+      "claims": {
+        "item": "case-43",
+        "from": "west",
+        "to": "union"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImVxdWlwbWVudCJ9.eyJpc3MiOiJlcXVpcG1lbnQiLCJyZWYiOiJoLTQzIiwia2luZCI6ImhhbmRvZmYtd2luZG93IiwiaXRlbSI6ImNhc2UtNDMiLCJmcm9tIjoid2VzdCIsInRvIjoidW5pb24ifQ.kyL4NE3MSHo1B2KuIZ66oQSTUZ_rlOnTLnh4UXkpEMIeoqZBTtSbQRoApu0E-kM6Fz1V_jdm55BBEi4x2rv2CA"
+    },
+    {
+      "arrived_at": 81,
+      "issuer": "equipment",
+      "kind": "return-receipt",
+      "id": "r-43",
+      "claims": {
+        "operation": "return-43",
+        "item": "case-43",
+        "received_at": 76
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImVxdWlwbWVudCJ9.eyJpc3MiOiJlcXVpcG1lbnQiLCJyZWYiOiJyLTQzIiwia2luZCI6InJldHVybi1yZWNlaXB0Iiwib3BlcmF0aW9uIjoicmV0dXJuLTQzIiwiaXRlbSI6ImNhc2UtNDMiLCJyZWNlaXZlZF9hdCI6NzZ9.ot5kccn--5zxL3R2Z_JGUFXQp6zsZCji-OKJ96dX9cQltxGnWUnoNpWEUJfF5tJHx2PIGMc4uOjYQpE5D5HeCg"
+    }
+  ]
+}
